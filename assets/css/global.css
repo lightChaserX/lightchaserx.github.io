@@ -640,3 +640,14 @@ p.pubinfo + p.pubinfo {
     border-color: #2c3036;
   }
 }
+
+
+/* tighter gap between the text sections (Media, Awards, Service, Talks) */
+.miscbody {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0 !important;
+}
+
+.miscbody > ul {
+    margin-bottom: 0;
+}
