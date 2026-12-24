@@ -1,10 +1,10 @@
 {
  "AlayaLab/AgentAssemble": 16,
- "AlayaLab/AlayaRenderer": 659,
+ "AlayaLab/AlayaRenderer": 660,
  "AlayaLab/AlayaRenderer-Flash": 65,
- "AlayaLab/AlayaWorld": 794,
+ "AlayaLab/AlayaWorld": 795,
  "AlayaLab/EditHero": 33,
- "AlayaLab/KaiNinja": 58,
+ "AlayaLab/KaiNinja": 59,
  "AlayaLab/MeshAxiom": 154,
  "AlayaLab/PROWBench": 58,
  "AlayaLab/WorldSculpt": 372,
@@ -28,7 +28,7 @@
  "weihui1308/CAP": 13,
  "weihui1308/HOTCOLDBlock": 36,
  "weihui1308/Moire-Backdoor-Attack": 16,
- "yichuanH/InfiniDream": 52,
+ "yichuanH/InfiniDream": 53,
  "youzhe0305/OuroWorld": 47,
  "youzhe0305/YoCausal": 39
 }
